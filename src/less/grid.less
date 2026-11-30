@@ -1,0 +1,39 @@
+.generarColumnas(@prefix, @columns, @iteracion: 1) when (@iteracion =< @columns) {
+    @selector: ~'.col-@{prefix}@{iteracion}';
+    @selectorOffset: ~'.offset-@{prefix}@{iteracion}';
+    @ancho: (100% / @columns * @iteracion);
+
+    @{selector} {
+        flex-basis: @ancho;
+        max-width: @ancho;
+    }
+
+    @{selectorOffset} {
+        margin-left: @ancho;
+    }
+
+    .generarColumnas(@prefix, @columns, (@iteracion + 1));
+}
+
+.grid {
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 (@spacing-base * -0.5);
+
+        [class*='col-'] {
+            flex: 0 0 auto;
+            padding: (@spacing-base * 0.5);
+        }
+
+        .generarColumnas('', 12);
+
+        @media (min-width: @breaks[tablet]) {
+            .generarColumnas('m-', 12);
+        }
+
+        @media (min-width: @breaks[desktop]) {
+            .generarColumnas('l-', 12);
+        }
+    }
+}

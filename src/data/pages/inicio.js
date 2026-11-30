@@ -1,38 +1,38 @@
 const inicioData = {
-    pageTitle: "Inicio | GM Repuestos",
+    pageTitle: "Inicio | GM Repuestos - Industrial, Automotriz y Más",
     hero: {
-        titulo: "Repuestos Automotrices de Calidad Garantizada",
-        subtitulo: "Todo lo que tu vehículo necesita en motor, suspensión, frenos y sistema eléctrico en un solo lugar.",
+        titulo: "Soluciones en Repuestos Industriales y Automotrices",
+        subtitulo: "Encuentra balineras, retenedores, chumaceras, cruces de cardán, cadenas, poleas, sprockets y mucho más con respaldo garantizado.",
         ctaTexto: "Explorar Catálogo",
         ctaLink: "catalogo.html",
-        imagen: "./img/productos-gm.jpeg",
-        imagenAlt: "Catálogo de repuestos automotrices GM Repuestos"
+        imagen: "./img/Productos_GM.jpeg",
+        imagenAlt: "Balineras, retenedores, cadenas y repuestos GM Repuestos"
     },
     categorias: [
         {
-            titulo: "Sistema de Motor",
-            descripcion: "Filtros, bandas, empaques, bombas de agua y componentes internos para un rendimiento óptimo.",
+            titulo: "Rodamientos y Sellos",
+            descripcion: "Balineras, chumaceras y retenedores de alta precisión diseñados para maquinaria industrial y aplicaciones automotrices.",
             enlace: "catalogo.html"
         },
         {
-            titulo: "Frenos y Suspensión",
-            descripcion: "Pastillas, discos, amortiguadores, rótulas y terminales para garantizar tu seguridad en carretera.",
+            titulo: "Transmisión de Potencia",
+            descripcion: "Cadenas, poleas y sprockets fabricados para soportar trabajo pesado y garantizar un rendimiento continuo.",
             enlace: "catalogo.html"
         },
         {
-            titulo: "Sistema Eléctrico",
-            descripcion: "Baterías, alternadores, sensores, bujías e iluminación de alta durabilidad para todo tipo de vehículo.",
+            titulo: "Cardán y Tracción",
+            descripcion: "Cruces de cardán y componentes mecánicos de alta resistencia para vehículos livianos, pesados y equipo de trabajo.",
             enlace: "catalogo.html"
         }
     ],
     beneficios: [
         {
             titulo: "Asesoría Técnica Especializada",
-            descripcion: "Te ayudamos a verificar la compatibilidad exacta de cada pieza con el modelo y año de tu vehículo."
+            descripcion: "Te ayudamos a identificar la medida, numeración y especificación exacta que requiere tu maquinaria o vehículo."
         },
         {
-            titulo: "Marcas Reconocidas",
-            descripcion: "Distribuimos repuestos originales y alternativos certificados con respaldo de fábrica."
+            titulo: "Calidad Industrial y Automotriz",
+            descripcion: "Trabajamos con marcas reconocidas que ofrecen durabilidad comprobada en condiciones exigentes."
         },
         {
             titulo: "Garantía Clara y Directa",

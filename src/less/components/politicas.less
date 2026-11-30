@@ -1,0 +1,53 @@
+.page-banner {
+    background-color: @color-gris-oscuro;
+    color: @color-blanco;
+    text-align: center;
+    padding: (@spacing-base * 3) @spacing-base;
+
+    h1 {
+        font-size: 2.2rem;
+        margin-bottom: (@spacing-base * 0.5);
+    }
+
+    p {
+        color: @color-gris-claro;
+        max-width: 700px;
+        .margin-center();
+    }
+}
+
+.politicas-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: (@spacing-base * 1.5);
+    max-width: 900px;
+    .margin-center();
+
+    .politica-item {
+        background-color: @color-blanco;
+        padding: (@spacing-base * 1.75);
+        border-radius: @border-radius-base;
+        border-left: 5px solid @accent-color;
+        .card-shadow(0.08);
+
+        .politica-num {
+            display: inline-block;
+            background-color: @color-gris-oscuro;
+            color: @accent-color;
+            font-weight: 800;
+            padding: 0.2rem 0.6rem;
+            border-radius: (@border-radius-base / 2);
+            margin-bottom: (@spacing-base * 0.5);
+        }
+
+        h2 {
+            color: @color-gris-oscuro;
+            margin-bottom: (@spacing-base * 0.5);
+            font-size: 1.35rem;
+        }
+
+        p {
+            color: @color-gris-texto;
+        }
+    }
+}

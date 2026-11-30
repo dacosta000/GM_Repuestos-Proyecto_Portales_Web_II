@@ -12,7 +12,7 @@ const getPageContext = (pagePath) => {
         case '/politicas.html':
             pageData = politicasData;
             break;
-        // Aquí tus compañeros agregarán /catalogo.html, /nosotros.html, etc.
+        // Aquí agregar /catalogo.html, /nosotros.html, etc.
         default:
             pageData = {};
             break;

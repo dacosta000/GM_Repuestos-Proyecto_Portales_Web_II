@@ -1,0 +1,31 @@
+// Mixins reutilizables
+.margin-center() {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.flex-center() {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-shadow(@opacity: 0.1) {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, @opacity);
+}
+
+.btn-base(@bg: @accent-color, @color: @color-gris-oscuro) {
+    display: inline-block;
+    padding: (@spacing-base * 0.75) (@spacing-base * 1.5);
+    background-color: @bg;
+    color: @color;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: @border-radius-base;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+
+    &:hover {
+        background-color: darken(@bg, 10%);
+        transform: translateY(-2px);
+    }
+}

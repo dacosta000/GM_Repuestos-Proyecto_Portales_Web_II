@@ -2,13 +2,13 @@ const politicasData = {
     pageTitle: "Políticas de Garantía y Devoluciones | GM Repuestos",
     encabezado: {
         titulo: "Políticas de Garantía y Devoluciones",
-        subtitulo: "Nuestro compromiso es brindarte seguridad y respaldo en cada repuesto que adquieres con nosotros."
+        subtitulo: "Nuestro compromiso es brindarte seguridad y respaldo en cada repuesto industrial o automotriz que adquieres con nosotros."
     },
     secciones: [
         {
             numero: "01",
             titulo: "Plazo de Garantía",
-            contenido: "Todos nuestros repuestos mecánicos cuentan con una garantía de 30 días calendario a partir de la fecha de facturación, cubriendo exclusivamente defectos de fabricación comprobables."
+            contenido: "Todos nuestros repuestos cuentan con una garantía de 30 días calendario a partir de la fecha de facturación, cubriendo exclusivamente defectos de fabricación comprobables."
         },
         {
             numero: "02",
@@ -17,8 +17,8 @@ const politicasData = {
         },
         {
             numero: "03",
-            titulo: "Excepciones en Partes Eléctricas",
-            contenido: "Por estándares de seguridad del fabricante, los componentes eléctricos y electrónicos (sensores, módulos, bobinas, relevadores y bombillos) no tienen cambio ni devolución una vez retirados del mostrador o instalados."
+            titulo: "Excepciones por Instalación o Uso",
+            contenido: "Por estándares de calidad del fabricante, las balineras, retenedores, chumaceras o cruces de cardán que hayan sido prensados, engrasados, golpeados o instalados incorrectamente no aplican para cambio ni devolución."
         },
         {
             numero: "04",

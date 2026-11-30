@@ -1,0 +1,9 @@
+.container {
+    width: 100%;
+    padding: (@spacing-base * 2) @spacing-base;
+
+    @media (min-width: @breaks[desktop]) {
+        .margin-center();
+        max-width: ceil(@breaks[desktop] * 1.15);
+    }
+}

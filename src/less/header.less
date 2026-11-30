@@ -1,0 +1,79 @@
+.site-header {
+    background-color: @primary-bg-color;
+    color: @primary-text-color;
+    border-bottom: 3px solid @accent-color;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    .header-container {
+        .margin-center();
+        max-width: ceil(@breaks[desktop] * 1.15);
+        padding: (@spacing-base * 0.75) @spacing-base;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: @spacing-base;
+    }
+
+    .brand-section {
+        display: flex;
+        align-items: center;
+        gap: (@spacing-base * 0.75);
+        text-decoration: none;
+        color: @primary-text-color;
+
+        .brand-logo {
+            height: 48px;
+            width: auto;
+            border-radius: (@border-radius-base / 2);
+        }
+
+        .brand-name {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .brand-tagline {
+            font-size: 0.78rem;
+            color: @accent-color;
+            font-weight: 500;
+        }
+    }
+
+    .main-nav {
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: (@spacing-base * 0.5);
+            align-items: center;
+
+            a {
+                color: @primary-text-color;
+                text-decoration: none;
+                padding: (@spacing-base * 0.5) (@spacing-base * 0.85);
+                border-radius: (@border-radius-base / 2);
+                font-weight: 500;
+                transition: background-color 0.3s ease, color 0.3s ease;
+
+                &:hover {
+                    background-color: lighten(@primary-bg-color, 10%);
+                    color: @accent-color;
+                }
+
+                &.nav-cta {
+                    .btn-base(@accent-color, @color-gris-oscuro);
+                    padding: (@spacing-base * 0.5) @spacing-base;
+                }
+            }
+        }
+    }
+}
