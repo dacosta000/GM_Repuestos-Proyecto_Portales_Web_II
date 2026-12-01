@@ -1,0 +1,19 @@
+1
+Nombre: Darwin Fernando Acosta García 
+Número de cuenta: 0801200108285 
+Usuario Git: dacosta000
+
+2
+Nombre: Derek Eduardo Lagos Diaz 
+Número de cuenta: 0801200604890
+Usuario Git: DerekLagos
+
+3
+Nombre: Jasson Enrique Mendoza Lopez
+Número de cuenta: 0501200110789
+Usuario Git: cheetobii
+
+4
+Nombre: Hiram Josue Amador Valenzuela
+Número de cuenta: 0801200310623
+Usuario Git: HiramVama
