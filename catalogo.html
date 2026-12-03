@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/less/style.less" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{pageTitle}}</title>
+</head>
+
+<body>
+
+    {{> Header}}
+
+    <main>
+
+        <!-- Encabezado del catálogo -->
+        <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+        <!-- Tarjetas de productos -->
+        <section class="container catalogo-section">
+
+            <h2 class="section-title">Nuestros Repuestos</h2>
+
+            <p class="catalogo-intro">
+                Conoce nuestra variedad de repuestos para aplicaciones
+                industriales y automotrices.
+            </p>
+
+            <div class="catalogo-grid">
+
+                {{#each productos}}
+
+                <article class="producto-card">
+
+                    <div class="producto-image-container">
+
+                        <img
+                            src="{{imagen}}"
+                            alt="{{nombre}}"
+                            class="producto-img"
+                        />
+
+                    </div>
+
+                    <div class="producto-info">
+
+                        <span class="producto-categoria">
+                            {{categoria}}
+                        </span>
+
+                        <h3>{{nombre}}</h3>
+
+                        <p>{{descripcion}}</p>
+
+                        <a href="atencion.html" class="producto-btn">
+                            Consultar producto
+                        </a>
+
+                    </div>
+
+                </article>
+
+                {{/each}}
+
+            </div>
+
+        </section>
+
+        <!-- Invitación de contacto -->
+        <section class="container catalogo-contacto">
+
+            <h2>¿Buscas un repuesto específico?</h2>
+
+            <p>
+                En GM Repuestos te asesoramos para encontrar el producto
+                adecuado según su aplicación, medida o referencia.
+            </p>
+
+            <a href="atencion.html" class="primary-btn">
+                Contáctanos
+            </a>
+
+        </section>
+
+    </main>
+
+    {{> Footer}}
+
+</body>
+</html>
