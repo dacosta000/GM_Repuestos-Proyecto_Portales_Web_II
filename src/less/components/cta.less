@@ -1,0 +1,23 @@
+.cta-contacto {
+    background-color: @color-gris-oscuro;
+    color: @color-blanco;
+    text-align: center;
+    padding: (@spacing-base * 2.5) (@spacing-base * 1.5);
+    border-radius: 10px;
+
+    h2 {
+        margin-bottom: @spacing-base;
+    }
+
+    p {
+        max-width: 650px;
+        .margin-center();
+        margin-bottom: (@spacing-base * 1.5);
+        color: lighten(@color-gris-claro, 12%);
+        line-height: 1.7;
+    }
+
+    a {
+        .btn-base();
+    }
+}

@@ -4,6 +4,9 @@ import politicasData from './pages/politicas.js';
 import nosotrosData from './pages/nosotros.js';
 import catalogoData from './pages/catalogo.js';
 import atencionData from './pages/atencion.js';
+import productoData from './pages/producto.js';
+import faqData from './pages/faq.js';
+import marcasData from './pages/marcas.js';
 
 const getPageContext = (pagePath) => {
     let pageData = {};
@@ -29,6 +32,18 @@ const getPageContext = (pagePath) => {
 
         case '/atencion.html':
             pageData = atencionData;
+            break;
+
+        case '/producto.html':
+            pageData = productoData;
+            break;
+
+        case '/faq.html':
+            pageData = faqData;
+            break;
+
+        case '/marcas.html':
+            pageData = marcasData;
             break;
 
         default:

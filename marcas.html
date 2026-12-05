@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/less/style.less" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{pageTitle}}</title>
+</head>
+
+<body>
+    {{> Header}}
+
+    <main>
+        <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">{{introduccion.titulo}}</h2>
+            <p class="catalogo-intro">{{introduccion.texto}}</p>
+
+            <div class="cards-grid">
+                {{#each marcas}}
+                <article class="gm-card marca-card">
+                    <div class="gm-card-body">
+                        <div class="marca-logo">
+                            {{#if logo}}
+                            <img src="{{logo}}" alt="{{nombre}}" />
+                            {{else}}
+                            <span>{{nombre}}</span>
+                            {{/if}}
+                        </div>
+                        <span class="producto-categoria">{{categoria}}</span>
+                        <h3>{{nombre}}</h3>
+                        <p>{{descripcion}}</p>
+                    </div>
+                </article>
+                {{/each}}
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="cta-contacto">
+                <h2>{{cierre.titulo}}</h2>
+                <p>{{cierre.texto}}</p>
+                <a href="{{cierre.enlace}}">{{cierre.boton}}</a>
+            </div>
+        </section>
+    </main>
+
+    {{> Footer}}
+</body>
+
+</html>
