@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/less/style.less" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{pageTitle}}</title>
+</head>
+
+<body>
+    {{> Header}}
+
+    <main>
+        <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+        <section class="container">
+            <div class="politicas-list">
+                {{#each secciones}}
+                <article class="politica-item">
+                    <span class="politica-num">{{numero}}</span>
+                    <h2>{{titulo}}</h2>
+                    <p>{{contenido}}</p>
+                </article>
+                {{/each}}
+            </div>
+        </section>
+    </main>
+
+    {{> Footer}}
+</body>
+
+</html>

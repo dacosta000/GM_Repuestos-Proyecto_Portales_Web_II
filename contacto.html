@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/less/style.less" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{pageTitle}}</title>
+</head>
+<body>
+    {{> Header}}
+    <main class="contact-page">
+
+        <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+        <!-- Tarjetas de contacto -->
+        <section class="quick-contact">
+            {{#each contactMethods}}
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <span>{{icon}}</span>
+                </div>
+
+                <div>
+                    <h3>{{title}}</h3>
+                    <p>{{value}}</p>
+                    <span>{{description}}</span>
+                </div>
+            </div>
+            {{/each}}
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section class="contact-form-section">
+
+            <div class="form-description">
+                <h2>Envíanos un mensaje</h2>
+                <p>
+                    ¿Tienes alguna consulta sobre nuestros productos o
+                    necesitas ayuda para encontrar un repuesto?
+                    Completa el formulario y nos pondremos en contacto contigo.
+                </p>
+
+                <!-- Horarios de atención -->
+                <div class="attention-info">
+                    <h3>Horario de atención</h3>
+
+                    {{#each schedules}}
+                    <p>{{day}}: {{hours}}</p>
+                    {{/each}}
+                </div>
+            </div>
+
+            <div class="contact-form">
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" placeholder="Ingresa tu nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Tu número de teléfono" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="brand">Marca del vehículo</label>
+
+                            <select id="brand" name="brand" required>
+                                <option value="">Selecciona una marca</option>
+
+                                {{#each brands}}
+                                <option value="{{this}}">{{this}}</option>
+                                {{/each}}
+
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Motivo de consulta</label>
+
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecciona un motivo</option>
+
+                            {{#each subjects}}
+                            <option value="{{this}}">{{this}}</option>
+                            {{/each}}
+
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Escribe tu consulta aquí..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Información final -->
+        <section class="contact-footer">
+            <h2>Estamos para ayudarte</h2>
+            <p>
+                Nuestro equipo está disponible para ayudarte a encontrar
+                los repuestos que necesitas.
+            </p>
+        </section>
+
+    </main>
+    {{> Footer}}
+</body>
+</html>

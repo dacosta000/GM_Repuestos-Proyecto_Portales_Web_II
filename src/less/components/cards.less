@@ -1,0 +1,72 @@
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: (@spacing-base * 1.5);
+
+    @media (min-width: @breaks[tablet]) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.gm-card {
+    background-color: @color-blanco;
+    border-radius: @border-radius-base;
+    border-top: 4px solid @accent-color;
+    padding: (@spacing-base * 1.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    .card-shadow(0.08);
+    transition: transform 0.25s ease;
+
+    &:hover {
+        transform: translateY(-4px);
+    }
+
+    h3 {
+        color: @color-gris-oscuro;
+        margin-bottom: (@spacing-base * 0.75);
+    }
+
+    p {
+        color: @color-gris;
+        margin-bottom: @spacing-base;
+    }
+
+    .btn-outline {
+        display: inline-block;
+        padding: (@spacing-base * 0.5) @spacing-base;
+        border: 2px solid @accent-color;
+        color: @color-gris-oscuro;
+        text-decoration: none;
+        font-weight: 700;
+        border-radius: (@border-radius-base / 2);
+        transition: background-color 0.25s ease;
+
+        &:hover {
+            background-color: @accent-color;
+        }
+    }
+}
+
+//Banner de la mascota en inicio
+.mascota-banner {
+    background-color: @color-blanco;
+    border-radius: @border-radius-base;
+    padding: (@spacing-base * 2);
+    margin-top: (@spacing-base * 2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: (@spacing-base * 2);
+    .card-shadow(0.08);
+
+    @media (min-width: @breaks[tablet]) {
+        flex-direction: row;
+    }
+
+    img {
+        width: 220px;
+        border-radius: @border-radius-base;
+    }
+}

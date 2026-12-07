@@ -1,13 +1,62 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>gm-repuestos-web</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="src/less/style.less" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{pageTitle}}</title>
+</head>
+
+<body>
+  {{> Header}}
+
+  <main>
+    <!-- Hero Principal -->
+    <section class="hero-gm">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1>{{hero.titulo}}</h1>
+          <p>{{hero.subtitulo}}</p>
+          <a href="{{hero.ctaLink}}" class="primary-btn">{{hero.ctaTexto}}</a>
+        </div>
+        <div class="hero-media">
+          <img src="{{hero.imagen}}" alt="{{hero.imagenAlt}}" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorías de Repuestos -->
+    <section class="container">
+      <h2 class="section-title">Categorías Principales</h2>
+      <div class="cards-grid">
+        {{#each categorias}}
+        {{> FeatureCard}}
+        {{/each}}
+      </div>
+    </section>
+
+    <!-- Respaldo y Mascota -->
+    <section class="container">
+      <h2 class="section-title">¿Por qué elegir GM Repuestos?</h2>
+      <div class="cards-grid">
+        {{#each beneficios}}
+        {{> FeatureCard}}
+        {{/each}}
+      </div>
+
+      <div class="mascota-banner">
+        <img src="./img/Mascoota_GM.jpeg" alt="Mascota oficial de GM Repuestos" />
+        <div>
+          <h3>¿Buscas un repuesto específico?</h3>
+          <p>Nuestro equipo está listo para asesorarte y confirmar existencias al instante. Consulta nuestras políticas
+            de respaldo o contáctanos directamente.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {{> Footer}}
+</body>
+
 </html>

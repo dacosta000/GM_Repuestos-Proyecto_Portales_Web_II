@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/less/style.less" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{pageTitle}}</title>
+</head>
+
+<body>
+
+    {{> Header}}
+
+    <main>
+
+        <!-- Encabezado -->
+        <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+        <!-- Servicios de atención -->
+        <section class="container">
+            <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
+
+            <div class="cards-grid">
+
+                {{#each servicios}}
+
+                <article class="politica-item">
+                    <h3>{{titulo}}</h3>
+                    <p>{{descripcion}}</p>
+                </article>
+
+                {{/each}}
+
+            </div>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section class="atencion-form-section">
+
+            <div class="atencion-form-header">
+
+                <span class="atencion-etiqueta">
+                    ESTAMOS PARA AYUDARTE
+                </span>
+
+                <h2>Envíanos tu consulta</h2>
+
+                <p>
+                    ¿Necesitas información sobre alguno de nuestros repuestos?
+                    Completa el siguiente formulario y cuéntanos cómo podemos ayudarte.
+                </p>
+
+            </div>
+
+            <div class="contact-form-container">
+
+                <form class="contact-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Escribe tu nombre"
+                                required
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo electronico</label>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+
+                            <input
+                                type="tel"
+                                id="telefono"
+                                name="telefono"
+                                placeholder="Tu número de teléfono"
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asunto">Motivo de consulta</label>
+
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="balineras">Balineras</option>
+                                <option value="retenedores">Retenedores</option>
+                                <option value="cardan">Cruces de Cardán</option>
+                                <option value="chumaceras">Chumaceras</option>
+                                <option value="cadenas">Cadenas</option>
+                                <option value="poleas">Poleas</option>
+                                <option value="sprockets">Sprockets</option>
+                                <option value="otro">Otra consulta</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group form-full">
+                            <label for="mensaje">Mensaje</label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="5"
+                                placeholder="Cuéntanos qué repuesto necesitas o qué información deseas consultar..."
+                                required
+                            ></textarea>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        Enviar consulta
+                    </button>
+
+                    <p class="form-note">
+                        En GM Repuestos estamos comprometidos con brindarte
+                        la atención necesaria.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    {{> Footer}}
+
+</body>
+
+</html>

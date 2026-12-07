@@ -1,0 +1,118 @@
+.btn-principal {
+    .btn-base();
+}
+
+.producto-detalle {
+    .producto-volver {
+        display: inline-block;
+        margin-bottom: @spacing-base;
+        color: #079fb5;
+        font-weight: 700;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    .detalle-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: (@spacing-base * 2);
+
+        @media (min-width: @breaks[tablet]) {
+            grid-template-columns: 0.9fr 1.1fr;
+            align-items: start;
+        }
+    }
+
+    .detalle-imagen {
+        .flex-center();
+        background-color: @color-blanco;
+        border-top: 4px solid #08bdd7;
+        border-radius: 10px;
+        padding: (@spacing-base * 1.5);
+        .card-shadow(0.08);
+
+        img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: contain;
+        }
+    }
+
+    .detalle-info {
+        .producto-categoria {
+            display: block;
+        }
+
+        h2 {
+            color: #292929;
+            font-size: 2rem;
+            margin: 0 0 @spacing-base;
+        }
+
+        h3 {
+            color: #292929;
+            font-size: 1.1rem;
+            margin: (@spacing-base * 1.5) 0 (@spacing-base * 0.5);
+        }
+    }
+
+    .detalle-descripcion {
+        color: #687078;
+        line-height: 1.7;
+    }
+
+    .detalle-lista {
+        list-style: none;
+        display: grid;
+        gap: (@spacing-base * 0.4);
+
+        li {
+            position: relative;
+            padding-left: 1.4rem;
+            color: @color-gris-texto;
+
+            &::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0.55em;
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background-color: #08bdd7;
+            }
+        }
+    }
+
+    .detalle-acciones {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: @spacing-base;
+        margin-top: (@spacing-base * 1.5);
+    }
+
+    .detalle-nota {
+        margin-top: @spacing-base;
+        color: #7b8187;
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+}
+
+.producto-vacio {
+    text-align: center;
+
+    h2 {
+        color: @color-gris-oscuro;
+        margin-bottom: @spacing-base;
+    }
+
+    p {
+        color: #687078;
+        margin-bottom: (@spacing-base * 1.5);
+    }
+}

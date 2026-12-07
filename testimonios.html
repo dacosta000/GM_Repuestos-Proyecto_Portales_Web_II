@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="src/less/style.less" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{pageTitle}}</title>
+</head>
+<body>
+  {{> Header}}
+  <main class="testimonials-page">
+     <section class="page-banner">
+            <h1>{{encabezado.titulo}}</h1>
+            <p>{{encabezado.subtitulo}}</p>
+        </section>
+
+          <!-- ESTADÍSTICAS -->
+        <section class="estadisticas" id="estadisticas">
+                
+                    {{#each statistics}}
+                        <div class="stat">
+                            <h2>{{value}}</h2>
+                            <p>{{label}}</p>
+                        </div>
+                    {{/each}}  
+                    
+        </section>
+
+        <!-- TESTIMONIOS -->
+        <section class="reviews">
+            <div class="section-heading">
+                <span>EXPERIENCIAS REALES</span>
+                <h2>Lo que dicen nuestros clientes</h2>
+                <p>
+                    La satisfacción de nuestros clientes es nuestra mejor
+                    carta de presentación.
+                </p>
+            </div>
+            <div class="reviews-grid" id="reviews-container">
+                    {{#each testimonials}}
+                        <article class="review-card">
+                            <div class="customer">
+                                <img
+                                    class="avatar"
+                                    src="{{image}}"
+                                    alt="Fotografía de {{name}}"
+                                >
+                                <div>
+                                    <h3>{{name}}</h3>
+                                    <p>{{occupation}}</p>
+                                </div>
+                            </div>
+
+                            <div class="stars">
+                                {{stars}}
+                            </div>
+
+                            <p class="review-comment">
+                                "{{comment}}"
+                            </p>
+                        </article>
+
+                    {{/each}}         
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section class="customer-gallery">
+
+            <div class="section-heading">
+                <span>NUESTROS CLIENTES</span>
+                <h2>Momentos que nos inspiran</h2>
+                <p>
+                    Seguimos trabajando para ofrecer soluciones
+                    a cada uno de nuestros clientes.
+                </p>
+            </div>
+            <div class="gallery-grid" id="gallery-container">
+                    {{#each gallery}}
+
+                        <div class="gallery-item">
+                            <img
+                                src="{{image}}"
+                                alt="{{description}}"
+                            >
+                        </div>
+                    {{/each}}
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <h2>¿Ya has comprado con nosotros?</h2>
+            <p>
+                Tu opinión es importante. Comparte tu experiencia
+                y ayúdanos a seguir mejorando.
+            </p>
+            <a href="contacto.html" class="cta-button">
+                Contáctanos
+            </a>
+        </section>
+    </main>
+  {{> Footer}}
+</body>
+</html>

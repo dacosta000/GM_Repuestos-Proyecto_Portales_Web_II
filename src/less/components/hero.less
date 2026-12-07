@@ -1,0 +1,47 @@
+.hero-gm {
+    background: linear-gradient(135deg, @color-gris-oscuro 0%, darken(@color-gris, 15%) 100%);
+    color: @color-blanco;
+    padding: (@spacing-base * 3) @spacing-base;
+
+    .hero-inner {
+        .margin-center();
+        max-width: ceil(@breaks[desktop] * 1.15);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: (@spacing-base * 2);
+        align-items: center;
+
+        @media (min-width: @breaks[tablet]) {
+            grid-template-columns: 1.1fr 0.9fr;
+        }
+    }
+
+    h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+        margin-bottom: @spacing-base;
+
+        @media (min-width: @breaks[desktop]) {
+            font-size: 2.8rem;
+        }
+    }
+
+    p {
+        color: lighten(@color-gris-claro, 12%);
+        font-size: 1.1rem;
+        margin-bottom: (@spacing-base * 1.5);
+    }
+
+    .primary-btn {
+        .btn-base(@accent-color, @color-gris-oscuro);
+    }
+
+    .hero-media {
+        img {
+            width: 100%;
+            border-radius: @border-radius-base;
+            border: 3px solid @accent-color;
+            .card-shadow(0.35);
+        }
+    }
+}

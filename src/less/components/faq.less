@@ -1,0 +1,33 @@
+.faq-item {
+    summary {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: @spacing-base;
+        cursor: pointer;
+        list-style: none;
+        color: @color-gris-oscuro;
+        font-size: 1.15rem;
+        font-weight: 700;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "+";
+            color: @accent-color;
+            font-size: 1.6rem;
+            line-height: 1;
+        }
+    }
+
+    &[open] summary::after {
+        content: "\2212";
+    }
+
+    p {
+        margin-top: @spacing-base;
+        line-height: 1.7;
+    }
+}
