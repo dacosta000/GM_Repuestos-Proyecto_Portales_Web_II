@@ -1,0 +1,283 @@
+
+
+// Flexbox
+.flex-center(@direction: row) {
+    display: flex;
+    flex-direction: @direction;
+    align-items: center;
+    justify-content: center;
+}
+
+// Tarjetas
+.card-style() {
+    background: @color-blanco;
+    border-radius: 12px;
+    border: 1px solid @color-blanco;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+// Transiciones
+.transition(@property: all) {
+    transition: @property 0.3s ease;
+}
+
+
+/* =================================
+   ESTRELLAS
+================================= */
+
+.stars {
+    color: @color-azul;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+
+/* =================================
+   ESTADÍSTICAS
+================================= */
+
+.estadisticas {
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 35px 10%;
+    gap: 20px;
+
+    .stat {
+
+        h2 {
+            font-size: 30px;
+            color: @color-azul;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: @color-gris;
+            font-size: 14px;
+        }
+    }
+}
+
+
+/* =================================
+   ENCABEZADOS
+================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+
+    h2 {
+        color: @color-gris-oscuro;
+        font-size: 32px;
+        margin: 12px 0;
+    }
+
+    p {
+        color: @color-gris;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+
+/* =================================
+   TESTIMONIOS
+================================= */
+
+.reviews {
+    padding: 80px 10%;
+
+    .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .review-card {
+        .card-style();
+        padding: 30px;
+        .transition(transform);
+
+        &:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+        }
+
+        h3 {
+            color: @color-gris-oscuro;
+            font-size: 19px;
+            margin: 18px 0 12px;
+        }
+
+        > p {
+            color: @color-gris;
+            line-height: 1.7;
+            font-size: 14px;
+            min-height: 95px;
+        }
+
+        .customer {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            border-top: 1px solid @color-blanco;
+            padding-top: 20px;
+            margin-top: 20px;
+
+            .avatar {
+                background: @color-gris-oscuro;
+                color: white;
+                width: 42px;
+                height: 42px;
+                border-radius: 50%;
+
+                .flex-center();
+
+                font-weight: bold;
+                font-size: 13px;
+                flex-shrink: 0;
+            }
+
+            h4 {
+                font-size: 14px;
+                margin-bottom: 5px;
+            }
+
+            span {
+                font-size: 12px;
+                color: #94a3b8;
+            }
+        }
+    }
+}
+
+
+/* =================================
+   GALERÍA
+================================= */
+
+.customer-gallery {
+    background: @color-blanco;
+    padding: 80px 10%;
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 12px;
+
+            .transition(transform);
+
+            &:hover {
+                transform: scale(1.03);
+            }
+        }
+    }
+}
+
+
+/* =================================
+   contactar
+================================= */
+
+.cta {
+    background: @color-gris-oscuro;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+
+    h2 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    p {
+        color: #cbd5e1;
+        margin-bottom: 25px;
+    }
+
+    .cta-button {
+        display: inline-block;
+        background: @color-azul;
+        color: @color-gris-oscuro;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 14px 28px;
+        border-radius: 6px;
+
+        .transition(background);
+
+        &:hover {
+            background: @color-azul;
+        }
+    }
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 50px 6%;
+        gap: 25px;
+    }
+
+    .reviews,
+    .customer-gallery {
+        padding: 60px 6%;
+    }
+
+    .reviews .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+
+        .hero-image {
+            height: 220px;
+        }
+    }
+
+    .statistics {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .reviews .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .customer-gallery .gallery-grid {
+        grid-template-columns: 1fr;
+
+        img {
+            height: 220px;
+        }
+    }
+
+    .cta h2 {
+        font-size: 25px;
+    }
+}

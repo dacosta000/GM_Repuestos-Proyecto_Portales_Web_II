@@ -7,6 +7,9 @@ import atencionData from './pages/atencion.js';
 import productoData from './pages/producto.js';
 import faqData from './pages/faq.js';
 import marcasData from './pages/marcas.js';
+import testimoniosData from './pages/testimonios.js';
+import ubicacionData from './pages/ubicacion.js';
+import contactoData from './pages/contacto.js';
 
 const getPageContext = (pagePath) => {
     let pageData = {};
@@ -44,6 +47,18 @@ const getPageContext = (pagePath) => {
 
         case '/marcas.html':
             pageData = marcasData;
+            break;
+
+        case '/testimonios.html':
+            pageData = testimoniosData;
+            break;
+
+        case '/ubicacion.html':
+            pageData = ubicacionData;
+            break;
+
+        case '/contacto.html':
+            pageData = contactoData;
             break;
 
         default:
